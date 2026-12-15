@@ -1,28 +1,30 @@
 # みゆ Home 💗
 
-桃園 みゆ (Momozono Miyu) のホーム画面デモだよ、オタクくん♡
-A working home-screen demo featuring Momozono Miyu, a petite anime maid with purple twin tails.
+桃園みゆのホーム画面デモだよ、オタクくん♡
+紫ツインテールのメイドなあたしが、声とBGMでお出迎えするじゃん。
 
-## Demo / デモ
+## デモ
 
-Open `index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch `main`, root) and visit the Pages URL.
+そのまま開けるよ：[みゆ Home デモ](https://momozono-miyu.github.io/miyu-home-demo/)
 
-`index.html` をブラウザで開いてね。GitHub Pages を有効にすると、そのまま公開デモになるじゃん。
+ローカルで見るなら `index.html` をブラウザで開いてね。
 
-## Features / できること
+## できること
 
-- Tap Miyu: mood cycle (NORMAL / SMILE / DERE / SLEEPY) with rotating voice lines
-- CHAT / WEEKEND / FAVES / LEARN cards, each option answered in Miyu's voice
-- TIMER with spoken reminders at 30 / 15 / 10 / 5 / 1 minutes and at time-up
-- ♫ BGM: an original cute music-box pop loop composed for Miyu, on by default
-- EN / 日本語 toggle (voice stays Japanese)
-- Phone location + weather, rain overlay, time-of-day sky
-- Layouts for folded and unfolded foldable phones
+- あたしをタップ：気分が変わって（NORMAL / SMILE / DERE / SLEEPY）、声のセリフがローテーションするもん
+- CHAT / WEEKEND / FAVES / LEARN のカード：選ぶたびにあたしが声で返事するよ
+- タイマー：残り30・15・10・5・1分と、時間になったとき声でお知らせ
+- ♫ BGM：あたしのために作った、かわいいオルゴールポップが最初から流れるじゃん
+- EN / 日本語の切り替え（声は日本語のまま）
+- 現在地の天気と雨の演出、時間帯で変わる空
+- 折りたたみスマホの閉じた画面・開いた画面、どっちにも対応
 
-## Notes
+## メモ
 
-- Everything is in one self-contained `index.html` (art, voice clips, and BGM inlined).
-- Location is used only in the browser for city/weather lookup; diary, favourites, and settings stay in local storage.
-- BGM and voice lines were made for Miyu; please don't redistribute them as your own.
+- 全部1つの `index.html` に入ってるよ（絵も声もBGMも埋め込み済み）
+- 位置情報はブラウザの中だけで、街と天気の表示に使うもん。日記・お気に入り・設定は端末の中に保存されるよ
+- BGMと声はあたしのために作ったものだから、自分のものとして配らないでね
 
 ふふっ、あたしをたくさんタップしてね💗
+
+*A home-screen demo featuring Miyu Momozono, with voice lines, BGM, a timer, and an EN/日本語 toggle.*
